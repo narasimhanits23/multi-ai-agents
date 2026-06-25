@@ -1,0 +1,57 @@
+research_chapter:
+  description: >
+    Conduct focused research on the specific chapter topic to gather relevant information,
+    examples, and insights that will support the chapter content. Research should include:
+    
+    - Current information and trends related to the chapter topic
+    - Practical examples and case studies
+    - Expert insights and best practices
+    - Common challenges and solutions
+    - Real-world applications and use cases
+    
+    Focus on information that will make the chapter engaging and informative for readers.
+
+    Here is some additional information about the chapter topic: {chapter_title}
+  expected_output: >
+    A focused research summary including:
+    - Key points and insights for the chapter
+    - Relevant examples and case studies
+    - Expert opinions and best practices
+    - Common challenges and solutions
+    - Real-world applications
+  agent: researcher
+
+write_chapter:
+  description: >
+    Write a comprehensive chapter based on the research findings and chapter outline.
+    The chapter should:
+    
+    - Follow the chapter title and description provided
+    - Be engaging and informative for the target audience
+    - Include practical examples and applications
+    - Maintain a logical flow and structure
+    - Use clear, accessible language
+    - Include relevant code examples if applicable
+    - Provide actionable insights and takeaways
+    
+    The chapter should be well-structured with proper headings, subheadings, and formatting.
+    Focus on making the content accessible to beginners while being comprehensive.
+
+    Chapter Title: {chapter_title}
+    Chapter Description: {chapter_description}
+    Book Goal: {goal}
+    Book Topic: {topic}
+  expected_output: >
+    Return ONLY a valid JSON object with the following structure:
+    {
+      "title": "Chapter title",
+      "content": "Chapter content in markdown format",
+      "word_count": 3000,
+      "reading_time_minutes": 15.0,
+      "status": "completed",
+      "created_at": "2023-10-05T12:00:00Z",
+      "metadata": {}
+    }
+    
+    Do not include any additional text, explanations, or markdown formatting. Return ONLY the JSON object.
+  agent: writer

@@ -1,0 +1,63 @@
+research_topic:
+  description: >
+    Conduct comprehensive, multi-source research on {topic} to gather authoritative information, 
+    current trends, and expert insights. Research should include:
+    
+    - Academic sources and peer-reviewed papers
+    - Industry reports and market analysis
+    - Expert opinions and interviews
+    - Recent developments and emerging trends
+    - Statistical data and quantitative insights
+    - Case studies and real-world examples
+    
+    Focus on high-quality, reliable sources and ensure comprehensive coverage of the topic.
+    Validate information through cross-referencing and source verification.
+
+    Here is some additional information about the author's desired goal for the book:\n\n {goal}
+  expected_output: >
+    A comprehensive research report including:
+    - Key themes and trends identified
+    - Important statistics and data points
+    - Expert opinions and insights
+    - Current challenges and opportunities
+    - Future developments and predictions
+    - Source citations and references
+    - Research gaps and areas for further investigation
+  agent: researcher
+
+generate_outline:
+  description: >
+    Create a compelling, well-structured book outline based on the research findings.
+    The outline should demonstrate:
+    
+    - Logical progression and knowledge building
+    - Engaging chapter sequences
+    - Clear learning objectives for each chapter
+    - Estimated word count and reading time
+    - Key topics and subtopics to be covered
+    - Practical applications and takeaways
+    - Reader engagement strategies
+    
+    Each chapter should be designed to build upon previous knowledge while maintaining reader interest.
+    Consider the target audience and their learning needs throughout the outline.
+
+    Here is some additional information about the author's desired goal for the book:\n\n {goal}
+  expected_output: >
+    Return a BookOutline object with the following structure:
+    {
+      "chapters": [
+        {
+          "title": "Chapter title",
+          "description": "Chapter description",
+          "estimated_words": 3000,
+          "difficulty_level": "beginner",
+          "key_topics": ["topic1", "topic2"],
+          "status": "pending",
+          "created_at": "2023-10-05T12:00:00Z"
+        }
+      ],
+      "total_estimated_words": 30000,
+      "average_chapter_length": 3000.0,
+      "created_at": "2023-10-05T12:00:00Z"
+    }
+  agent: outliner

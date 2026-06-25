@@ -1,0 +1,42 @@
+# Game Builder Crew Settings Configuration
+
+# Model Configuration
+models:
+  default_model: "gpt-4o"
+  fallback_model: "gpt-3.5-turbo"
+  temperature: 0.7
+  max_tokens: 4000
+
+# Output Configuration
+output:
+  save_generated_code: true
+  output_directory: "generated_games"
+  include_timestamp: true
+  format: "python"
+
+# Quality Assurance
+qa:
+  enable_code_review: true
+  enable_security_check: true
+  enable_performance_check: true
+  min_code_quality_score: 0.8
+
+# Game Templates
+templates:
+  default_template: "example3_snake"
+  available_templates:
+    - "example1_pacman"
+    - "example2_pacman" 
+    - "example3_snake"
+
+# Logging
+logging:
+  level: "INFO"
+  save_logs: true
+  log_directory: "logs"
+
+# Performance
+performance:
+  max_iterations: 10
+  timeout_seconds: 300
+  enable_caching: true 

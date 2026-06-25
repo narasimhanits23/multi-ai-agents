@@ -1,0 +1,21 @@
+{
+  "name": "data-analyst-agent",
+  "version": "0.2.0",
+  "description": "An advanced agentic CSV/SQL data analyst powered by Groq + Phidata, featuring EDA, visualization, and SQL querying capabilities.",
+  "entrypoint": "playground.py",
+  "features": {
+    "agents": ["EDA Agent", "Plot Agent", "SQL Agent", "Orchestrator Agent"],
+    "capabilities": [
+      "Exploratory Data Analysis",
+      "Data Visualization",
+      "SQL Query Execution",
+      "Multi-Agent Collaboration"
+    ],
+    "future_enhancements": [
+      "Natural Language Querying",
+      "Advanced Visualizations",
+      "Real-Time Data Support",
+      "Authentication and Authorization"
+    ]
+  }
+}

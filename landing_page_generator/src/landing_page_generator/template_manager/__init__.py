@@ -1,0 +1,1 @@
+# Template manager module for landing page generator 

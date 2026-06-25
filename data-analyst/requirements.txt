@@ -1,0 +1,6 @@
+phidata
+pandas
+plotly
+sqlalchemy
+openai
+db-sqlite3
